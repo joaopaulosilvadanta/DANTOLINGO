@@ -1,0 +1,7 @@
+{
+  "name": "JOTAP Linguas",
+  "description": "An engaging, Duolingo-style language learning app powered by Gemini. Learn languages through gamified lessons, interactive exercises, and real-time conversation practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
